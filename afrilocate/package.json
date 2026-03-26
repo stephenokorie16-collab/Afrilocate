@@ -1,0 +1,34 @@
+{
+  "name": "afrilocate",
+  "version": "1.0.0",
+  "description": "Study Abroad Scholarship Platform for African Students",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server -p 8000",
+    "dev": "http-server -c-1 -p 8000",
+    "build": "echo 'No build needed for static site'",
+    "upgrade-to-nextjs": "npx create-next-app@latest .",
+    "lint": "echo 'Add ESLint configuration'"
+  },
+  "keywords": [
+    "scholarships",
+    "study-abroad",
+    "african-students",
+    "education",
+    "global-opportunities"
+  ],
+  "author": "Chikanma Okorie",
+  "license": "proprietary",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/afrilocate/website"
+  },
+  "homepage": "https://afrilocate.com",
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}

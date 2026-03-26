@@ -1,0 +1,219 @@
+{
+  "site": {
+    "name": "AfriLocate by Chikanma Okorie",
+    "tagline": "Your Gateway to Global Education",
+    "description": "Study abroad scholarship platform for African students",
+    "url": "https://afrilocate.com",
+    "email": "support@afrilocate.com",
+    "phone": "+234 (123) 456-7890",
+    "whatsapp": "+234 (123) 456-7890",
+    "businessHours": "Mon-Fri: 9AM - 6PM WAT"
+  },
+  "branding": {
+    "colors": {
+      "primary_orange": "#FF8C42",
+      "primary_blue": "#1E5A96",
+      "accent_orange": "#FFB347",
+      "white": "#FFFFFF",
+      "dark_gray": "#333333",
+      "text_gray": "#666666",
+      "light_gray": "#F5F5F5",
+      "border_gray": "#DDDDDD",
+      "light_blue": "#E8F4F8"
+    },
+    "fonts": {
+      "family": "'Segoe UI', Tahoma, Geneva, Verdana, sans-serif",
+      "heading": "2.5rem",
+      "subheading": "1.8rem",
+      "body": "1rem"
+    }
+  },
+  "scholarships": {
+    "categories": [
+      {
+        "id": 1,
+        "title": "University Partnerships",
+        "icon": "🎓",
+        "description": "Direct scholarships from leading universities in USA, UK, Canada, and Australia",
+        "benefits": [
+          "Full tuition coverage",
+          "Living stipend included",
+          "Visa assistance"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Merit-Based Awards",
+        "icon": "💰",
+        "description": "Competitive scholarships based on academic excellence and potential",
+        "benefits": [
+          "Up to 100% coverage",
+          "Renewable annually",
+          "Professional mentoring"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Government Grants",
+        "icon": "🌍",
+        "description": "Government-funded opportunities from multiple countries",
+        "benefits": [
+          "Subsidized education",
+          "Cultural exchange programs",
+          "Networking opportunities"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Corporate Sponsorships",
+        "icon": "👔",
+        "description": "Internship-linked scholarships from Fortune 500 companies",
+        "benefits": [
+          "Paid internships",
+          "Career pathway",
+          "Industry mentors"
+        ]
+      }
+    ]
+  },
+  "ebook": {
+    "title": "The Complete Guide to Study Abroad Scholarships",
+    "subtitle": "Scholarships Made Simple",
+    "description": "Discover the insider secrets that helped over 5,000 African students secure scholarships to top universities worldwide.",
+    "regularPrice": 49,
+    "currentPrice": 29,
+    "currency": "USD",
+    "features": [
+      "Step-by-step scholarship application process",
+      "How to write compelling personal statements",
+      "Interview preparation strategies",
+      "Top 100+ verified scholarship opportunities",
+      "Common mistakes to avoid",
+      "Timeline and checklist for applications",
+      "Essential documents preparation guide",
+      "Financial planning for international students"
+    ],
+    "guarantees": [
+      "30-day money-back guarantee",
+      "Instant digital delivery"
+    ]
+  },
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Amara Okafor",
+      "origin": "Nigeria",
+      "destination": "MIT",
+      "country": "USA",
+      "program": "Computer Science",
+      "stars": 5,
+      "quote": "AfriLocate's guide was a game-changer. I followed their strategies and got a full scholarship to MIT. The step-by-step process made everything clear!"
+    },
+    {
+      "id": 2,
+      "name": "Kwame Asante",
+      "origin": "Ghana",
+      "destination": "Oxford",
+      "country": "UK",
+      "program": "Engineering",
+      "stars": 5,
+      "quote": "I was skeptical at first, but the e-book covered everything I needed. The interview tips and essay writing guidance were invaluable. Highly recommended!"
+    },
+    {
+      "id": 3,
+      "name": "Zainab Hassan",
+      "origin": "Kenya",
+      "destination": "U of Toronto",
+      "country": "Canada",
+      "program": "Medicine",
+      "stars": 5,
+      "quote": "The scholarship matching service connected me with opportunities I never knew existed. Now I'm studying at University of Toronto with full funding!"
+    },
+    {
+      "id": 4,
+      "name": "Chisom Nwosu",
+      "origin": "Nigeria",
+      "destination": "University of Sydney",
+      "country": "Australia",
+      "program": "Business Administration",
+      "stars": 5,
+      "quote": "The resources and support from AfriLocate made the application process so smooth. I'm currently at Sydney University and couldn't be happier!"
+    },
+    {
+      "id": 5,
+      "name": "Adeyemi Johnson",
+      "origin": "Nigeria",
+      "destination": "Stanford",
+      "country": "USA",
+      "program": "Master's in AI",
+      "stars": 5,
+      "quote": "From application to acceptance took 4 months. The timeline and checklist kept me organized. Best investment I made in my education!"
+    },
+    {
+      "id": 6,
+      "name": "Nia Bandele",
+      "origin": "South Africa",
+      "destination": "ETH Zurich",
+      "country": "Switzerland",
+      "program": "Physics",
+      "stars": 5,
+      "quote": "I didn't think I had a chance, but AfriLocate showed me that every student has opportunities. Now I'm at ETH Zurich with a prestigious scholarship!"
+    }
+  ],
+  "destinations": [
+    {
+      "id": 1,
+      "name": "United States",
+      "code": "usa",
+      "scholarships": 150
+    },
+    {
+      "id": 2,
+      "name": "United Kingdom",
+      "code": "uk",
+      "scholarships": 120
+    },
+    {
+      "id": 3,
+      "name": "Canada",
+      "code": "canada",
+      "scholarships": 100
+    },
+    {
+      "id": 4,
+      "name": "Australia",
+      "code": "australia",
+      "scholarships": 80
+    },
+    {
+      "id": 5,
+      "name": "Europe",
+      "code": "europe",
+      "scholarships": 200
+    }
+  ],
+  "social": {
+    "twitter": "https://twitter.com/afrilocate",
+    "linkedin": "https://linkedin.com/company/afrilocate",
+    "instagram": "https://instagram.com/afrilocate",
+    "facebook": "https://facebook.com/afrilocate"
+  },
+  "legal": {
+    "privacyPolicy": "/privacy",
+    "termsOfService": "/terms",
+    "copyrightYear": 2024,
+    "organization": "AfriLocate by Chikanma Okorie"
+  },
+  "forms": {
+    "scholarship_matching": {
+      "fields": ["country_of_origin", "destination_country", "email"],
+      "successMessage": "Thank you! Check your email for matched scholarships.",
+      "errorMessage": "Please fill in all fields correctly."
+    },
+    "contact": {
+      "fields": ["name", "email", "message"],
+      "successMessage": "Message sent successfully! We'll get back to you soon.",
+      "errorMessage": "Please fill in all fields."
+    }
+  }
+}
